@@ -2,25 +2,23 @@
 
 语法：
 
-`class class_name{`
-    `var $var_name;`
-`}`
+
 
 举个例子说明，如果定义一个 人 的类，那么人的 姓名、年龄、性别 等等便可以看做 人 这个类的属性。
 
 PHP 定义类通常语法格式如下：
 
-`<?php`
-`class phpClass {`
-  `var $var1;`
-  `var $var2 = "constant string";`
-  
-  `function myfunc ($arg1, $arg2) {`
-     `[..]`
-  `}`
-  `[..]`
-`}`
-`?>`
+> <?php
+> class phpClass {
+>   var $var1;
+>   var $var2 = "constant string";
+>   
+>   function myfunc ($arg1, $arg2) {
+>      [..]
+>   }
+>   [..]
+> }
+> ?>
 
 解析如下：
 
