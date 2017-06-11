@@ -1,34 +1,9 @@
-`<?php`
+属性：通过在类定义中使用关键字 var 来声明变量，即创建了类的属性，也叫类的成员属性。
 
-`//Declare`
+语法：
+class class_name{
+    var $var_name;
+}
 
-`class Message{`
-	`var $name;`
-	`var $time;`
-	`var $content;`
-	
-	`function __construct($n, $t, $c){`
-		`$this->name = $n;`
-		`$this->time = $t;`
-		`$this->content = $c;`
-	`}`
-	
-	`function show(){`
-		`echo "Name:".$this->name."<br>";`
-		`echo "Time:".$this->time."<br>";`
-		`echo "Content:".$this->content."<br>";`
-		`echo "--------------------------------";`
-	`}`
-`}`
+举个例子说明，如果定义一个 人 的类，那么人的 姓名、年龄、性别 等等便可以看做 人 这个类的属性。
 
-`//Implement`
-
-`$m = new Message("Xiao Chen","2017-06-11","I am Xiao Chen");`
-`$m->show();`
-
-`// echo "<br>";`
-`// echo "+++++++++++++++++++++"."<br>";`
-`// var_dump($m);`
-`// echo "<br>"."+++++++++++++++++++++";`
-
-`?>`
